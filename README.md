@@ -175,16 +175,6 @@ I enjoy football and actively play as a midfielder for **Brothers FC Kolatuli**.
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <a href="https://github.com/Rahim-Ahmed-10">
-    <img src="https://github-profile-trophy.vercel.app/?username=Rahim-Ahmed-10&theme=darkhub&column=6&margin-w=15&margin-h=15" width="100%" alt="GitHub Trophies" />
-  </a>
-</div>
-
-<br/>
-
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -201,16 +191,6 @@ I enjoy football and actively play as a midfielder for **Brothers FC Kolatuli**.
 <div align="center">
   <a href="https://github.com/Rahim-Ahmed-10">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahim-Ahmed-10&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
-  </a>
-</div>
-
-<br/>
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <a href="https://github.com/Rahim-Ahmed-10">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rahim-Ahmed-10&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
   </a>
 </div>
 
