@@ -171,53 +171,8 @@ I enjoy football and actively play as a midfielder for **Brothers FC Kolatuli**.
 
   <!-- ==================== ROW 2 ==================== -->
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">⚽ SquadCraft</h3>
-      <p align="center"><b>Sports Management & Tactical Planning Platform</b></p>
-      <p>A full-stack football management platform designed for squad management, tactical formation planning, and interactive lineup configuration.</p>
-      <h4>✨ Key Features:</h4>
-      <ul>
-        <li>⚽ Interactive pitch & tactical formation builder</li>
-        <li>🧠 Match strategy & lineup planning</li>
-        <li>👥 Squad roster & player stats management</li>
-        <li>🔐 Secure Authentication & AI tactical assistant</li>
-        <li>📱 Fully responsive interface</li>
-      </ul>
-      <p><b>🧰 Tech Stack:</b> <code>Next.js</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>MongoDB</code> <code>JWT</code></p>
-      <hr/>
-      <div align="center">
-        <a href="https://squadraft-client.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/🌐%20Live%20Demo-007ACC?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/Rahim-Ahmed-10/Squadraft-client" target="_blank">
-          <img src="https://img.shields.io/badge/💻%20Source%20Code-181717?style=for-the-badge&logo=github" />
-        </a>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🏥 MediCare Connect</h3>
-      <p align="center"><b>Healthcare Digital Ecosystem & Telemedicine</b></p>
-      <p>A comprehensive healthcare platform connecting patients with doctors through appointment scheduling, digital health services, and online payments.</p>
-      <h4>✨ Key Features:</h4>
-      <ul>
-        <li>👨‍⚕️ Doctor directory & schedule management</li>
-        <li>📅 Instant appointment booking workflow</li>
-        <li>💳 Secure Stripe payment integration</li>
-        <li>👤 Patient dashboard & analytics charts</li>
-        <li>🎨 Smooth Framer Motion interactions</li>
-      </ul>
-      <p><b>🧰 Tech Stack:</b> <code>Next.js</code> <code>Express.js</code> <code>MongoDB</code> <code>Better Auth</code> <code>Stripe</code></p>
-      <hr/>
-      <div align="center">
-        <a href="https://medicare-connect-client-theta.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/🌐%20Live%20Demo-007ACC?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/Rahim-Ahmed-10/medicare-connect-client" target="_blank">
-          <img src="https://img.shields.io/badge/💻%20Source%20Code-181717?style=for-the-badge&logo=github" />
-        </a>
-      </div>
-    </td>
-  </tr>
+    
+  
 </table>
 
 <div align="center">
