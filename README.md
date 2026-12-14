@@ -7,7 +7,7 @@
 
   <!-- ==================== TYPING HEADER ==================== -->
   <a href="https://github.com/Rahim-Ahmed-10">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;Next.js+15+%26+TypeScript+Developer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Functional+Products" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;Next.js+%26+TypeScript+Developer;AI-Powered+Web+Application+Builder;Turning+Ideas+Into+Functional+Products" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -15,8 +15,8 @@
   <!-- ==================== PROFILE BADGES ==================== -->
   <p align="center">
     <img src="https://img.shields.io/badge/Role-Full%20Stack%20Developer-007ACC?style=for-the-badge&logo=codeforces&logoColor=white" />
-    <img src="https://img.shields.io/badge/Stack-Next.js%2015%20%7C%20TypeScript-00F2FE?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Location-Bangladesh-FF4B4B?style=for-the-badge&logo=googlemaps&logoColor=white" />
+    <img src="https://img.shields.io/badge/Stack-Next.js%20%7C%20TypeScript%20%7C%20PostgreSQL-00F2FE?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+    <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-FF4B4B?style=for-the-badge&logo=googlemaps&logoColor=white" />
     <img src="https://img.shields.io/badge/Hire%20Me-Open%20To%20Work-43A047?style=for-the-badge&logo=linkedin&logoColor=white" />
   </p>
 
@@ -30,15 +30,15 @@
 
 Hi! I'm **Md. Rahim Miah**, a passionate **Full Stack Web Developer** from Bangladesh.
 
-I enjoy building modern, scalable, and user-friendly web applications with a strong focus on clean code, performance, and real-world problem solving.
+I specialize in building modern, scalable, and user-friendly web applications with a strong focus on clean architecture, performance, AI integration, and real-world problem solving.
 
 ### 🚀 Currently Working On
 
-- 🔭 Building full-stack applications using **Next.js, React.js, and Express.js**
-- 🧠 Improving my knowledge of **TypeScript, DSA, and Problem Solving**
-- 🤖 Exploring **AI integrations and AI-powered applications**
-- ⚡ Working on scalable APIs and modern web architectures
-- 🌱 Continuously learning new technologies and development practices
+- 🔭 Building full-stack applications using **Next.js, React.js, TypeScript, and Express.js**
+- 🗄️ Architecting relational & NoSQL data models with **PostgreSQL, Prisma ORM, and MongoDB**
+- 🤖 Integrating **AI analytics & intelligent features** into web applications
+- 🔐 Implementing secure role-based authentication using **Better Auth & JWT**
+- 🌱 Continuously refining **DSA, System Design, and scalable API architectures**
 
 ### 💡 My Goal
 
@@ -69,17 +69,19 @@ I enjoy football and actively play as a midfielder for **Brothers FC Kolatuli**.
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Better_Auth-0F172A?style=for-the-badge&logo=auth0&logoColor=white" />
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
 
 ### 💳 APIs & Integrations
 <p align="center">
   <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Gemini%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
-  <img src="https://img.shields.io/badge/Authentication-000000?style=for-the-badge&logo=auth0&logoColor=white" />
 </p>
 
 ### 🛠️ Tools & Workflow
@@ -100,15 +102,15 @@ I enjoy football and actively play as a midfielder for **Brothers FC Kolatuli**.
 
 | Area | Focus |
 | :--- | :--- |
-| **🎨 Frontend** | React.js, Next.js, TypeScript, Tailwind CSS |
+| **🎨 Frontend** | React.js, Next.js, TypeScript, Tailwind CSS, Framer Motion |
 | **⚙️ Backend** | Node.js, Express.js, REST APIs |
-| **🗄️ Database** | MongoDB, Firebase, Prisma |
-| **🔐 Security** | JWT & Authentication |
-| **💳 Payments** | Stripe Integration |
+| **🗄️ Database** | PostgreSQL, Prisma ORM, MongoDB, Firebase |
+| **🔐 Security** | Better Auth, JWT & Role-Based Access Control |
+| **🤖 AI & Payments** | Google Gemini AI Analytics, Stripe Integration |
 | **🔧 Development** | Git, GitHub, Postman |
 | **🚀 Deployment** | Vercel, Netlify |
 | **🧠 Problem Solving** | Debugging, DSA & Logical Thinking |
-| **🤝 Collaboration** | Git-based Team Development |
+| **🤝 Collaboration** | Agile & Git-based Team Development |
 
 <br/>
 
@@ -117,26 +119,75 @@ I enjoy football and actively play as a midfielder for **Brothers FC Kolatuli**.
 ## 🚀 Featured Projects
 
 <table>
+  <!-- ==================== ROW 1 ==================== -->
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎓 EduNexus</h3>
+      <p align="center"><b>Full-Stack School Management Ecosystem</b><br/><i>🏆 2nd Place Winner (30+ Teams) — Endgame-13 Showcase</i></p>
+      <p>An enterprise-grade school management platform streamlining academic operations, role-based portals, attendance tracking, and administrative workflows.</p>
+      <h4>✨ Key Features:</h4>
+      <ul>
+        <li>🏫 Multi-role dashboards (Admin, Teacher, Student)</li>
+        <li>📊 Academic records, results & attendance management</li>
+        <li>🔐 Secure session & RBAC via Better Auth</li>
+        <li>🗄️ Relational data modeling with PostgreSQL & Prisma</li>
+        <li>📱 Clean, responsive editorial UI</li>
+      </ul>
+      <p><b>🧰 Tech Stack:</b> <code>Next.js</code> <code>TypeScript</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Better Auth</code></p>
+      <hr/>
+      <div align="center">
+        <a href="https://school-management-system-psi-ten.vercel.app" target="_blank">
+          <img src="https://img.shields.io/badge/🌐%20Live%20Demo-007ACC?style=for-the-badge" />
+        </a>
+        <a href="https://github.com/Rahim-Ahmed-10" target="_blank">
+          <img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github" />
+        </a>
+      </div>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🚗 DriveVue AI</h3>
+      <p align="center"><b>AI-Powered Car Rental & Fleet Management Platform</b></p>
+      <p>A modern full-stack vehicle rental and fleet analytics platform integrating Google Gemini AI for smart fleet insights, pricing intelligence, and seamless booking workflows.</p>
+      <h4>✨ Key Features:</h4>
+      <ul>
+        <li>🤖 AI-powered fleet analytics & demand insights</li>
+        <li>🚘 Real-time vehicle availability & booking engine</li>
+        <li>📊 Admin fleet control & revenue tracking</li>
+        <li>🔐 Role-protected REST APIs with JWT</li>
+        <li>📱 Responsive modern UI with TypeScript</li>
+      </ul>
+      <p><b>🧰 Tech Stack:</b> <code>Next.js</code> <code>TypeScript</code> <code>Express.js</code> <code>MongoDB</code> <code>Gemini AI</code> <code>JWT</code></p>
+      <hr/>
+      <div align="center">
+        <a href="https://drivevue-ai-client.vercel.app" target="_blank">
+          <img src="https://img.shields.io/badge/🌐%20Live%20Demo-007ACC?style=for-the-badge" />
+        </a>
+        <a href="https://github.com/Rahim-Ahmed-10" target="_blank">
+          <img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github" />
+        </a>
+      </div>
+    </td>
+  </tr>
+
+  <!-- ==================== ROW 2 ==================== -->
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">⚽ SquadCraft</h3>
       <p align="center"><b>Sports Management & Tactical Planning Platform</b></p>
-      <p>A full-stack football management platform designed for squad management, tactical planning, and interactive lineup configuration.</p>
-      <br/>
+      <p>A full-stack football management platform designed for squad management, tactical formation planning, and interactive lineup configuration.</p>
       <h4>✨ Key Features:</h4>
       <ul>
-        <li>⚽ Interactive squad builder</li>
-        <li>🧠 Tactical lineup planning</li>
-        <li>👥 Team roster management</li>
-        <li>🔐 Secure Authentication</li>
-        <li>📱 Fully Responsive interface</li>
+        <li>⚽ Interactive pitch & tactical formation builder</li>
+        <li>🧠 Match strategy & lineup planning</li>
+        <li>👥 Squad roster & player stats management</li>
+        <li>🔐 Secure Authentication & AI tactical assistant</li>
+        <li>📱 Fully responsive interface</li>
       </ul>
-      <br/>
-      <p><b>🧰 Technologies:</b> <code>Next.js 15</code>, <code>Tailwind CSS</code>, <code>Node.js</code>, <code>MongoDB</code>, <code>JWT</code></p>
+      <p><b>🧰 Tech Stack:</b> <code>Next.js</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>MongoDB</code> <code>JWT</code></p>
       <hr/>
       <div align="center">
         <a href="https://squadraft-client.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/🌐%20Live%20Application-007ACC?style=for-the-badge" />
+          <img src="https://img.shields.io/badge/🌐%20Live%20Demo-007ACC?style=for-the-badge" />
         </a>
         <a href="https://github.com/Rahim-Ahmed-10/Squadraft-client" target="_blank">
           <img src="https://img.shields.io/badge/💻%20Source%20Code-181717?style=for-the-badge&logo=github" />
@@ -146,22 +197,20 @@ I enjoy football and actively play as a midfielder for **Brothers FC Kolatuli**.
     <td width="50%" valign="top">
       <h3 align="center">🏥 MediCare Connect</h3>
       <p align="center"><b>Healthcare Digital Ecosystem & Telemedicine</b></p>
-      <p>A comprehensive healthcare platform connecting patients with doctors through appointment booking, digital healthcare services, and online payments.</p>
-      <br/>
+      <p>A comprehensive healthcare platform connecting patients with doctors through appointment scheduling, digital health services, and online payments.</p>
       <h4>✨ Key Features:</h4>
       <ul>
-        <li>👨‍⚕️ Doctor management</li>
-        <li>📅 Appointment booking</li>
-        <li>💳 Stripe payment integration</li>
-        <li>👤 Patient management & Dashboard</li>
-        <li>🎨 Framer Motion animations</li>
+        <li>👨‍⚕️ Doctor directory & schedule management</li>
+        <li>📅 Instant appointment booking workflow</li>
+        <li>💳 Secure Stripe payment integration</li>
+        <li>👤 Patient dashboard & analytics charts</li>
+        <li>🎨 Smooth Framer Motion interactions</li>
       </ul>
-      <br/>
-      <p><b>🧰 Technologies:</b> <code>Next.js</code>, <code>Express.js</code>, <code>MongoDB</code>, <code>Stripe</code>, <code>Framer Motion</code></p>
+      <p><b>🧰 Tech Stack:</b> <code>Next.js</code> <code>Express.js</code> <code>MongoDB</code> <code>Better Auth</code> <code>Stripe</code></p>
       <hr/>
       <div align="center">
         <a href="https://medicare-connect-client-theta.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/🌐%20Live%20Application-007ACC?style=for-the-badge" />
+          <img src="https://img.shields.io/badge/🌐%20Live%20Demo-007ACC?style=for-the-badge" />
         </a>
         <a href="https://github.com/Rahim-Ahmed-10/medicare-connect-client" target="_blank">
           <img src="https://img.shields.io/badge/💻%20Source%20Code-181717?style=for-the-badge&logo=github" />
@@ -170,6 +219,13 @@ I enjoy football and actively play as a midfielder for **Brothers FC Kolatuli**.
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <br/>
+  <a href="https://rahim-digital-portfolio.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/🚀%20Explore%20All%20Projects%20on%20My%20Portfolio-06B6D4?style=for-the-badge" />
+  </a>
+</div>
 
 <br/>
 
@@ -279,8 +335,8 @@ Full-Time Roles • Remote Jobs • Onsite Jobs • Freelance Projects • Contr
     <img src="https://img.shields.io/badge/Email-rahimahmed01690%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   &nbsp;
-  <a href="https://fb.com/100071816113262" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-Md.%20Rahim%20Miah-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  <a href="https://www.linkedin.com/in/rahimahmed01" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Md.%20Rahim%20Miah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
   <a href="https://rahim-digital-portfolio.netlify.app" target="_blank">
@@ -303,14 +359,14 @@ Full-Time Roles • Remote Jobs • Onsite Jobs • Freelance Projects • Contr
 | Metric | Details |
 | :--- | :--- |
 | **👨‍💻 Role** | Full Stack Web Developer |
-| **⚛️ Frontend** | React.js • Next.js • TypeScript |
+| **⚛️ Frontend** | React.js • Next.js • TypeScript • Tailwind CSS |
 | **⚙️ Backend** | Node.js • Express.js |
-| **🗄️ Database** | MongoDB • Firebase • Prisma |
-| **🔐 Authentication** | JWT |
-| **💳 Payments** | Stripe |
+| **🗄️ Database** | PostgreSQL • Prisma • MongoDB • Firebase |
+| **🔐 Authentication** | Better Auth • JWT |
+| **🤖 AI & Payments** | Google Gemini AI • Stripe |
 | **🛠️ Tools** | Git • GitHub • Postman • VS Code |
 | **☁️ Deployment** | Vercel • Netlify |
-| **🌍 Location** | Bangladesh |
+| **🌍 Location** | Dhaka, Bangladesh |
 | **💼 Availability** | Open To Work |
 
 </div>
